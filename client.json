@@ -1,0 +1,26 @@
+{
+  "clientSlug": "madmax-travels",
+  "brandName": "MadMax Travels",
+  "domain": "madmax-travels.com",
+  "logo": {
+    "type": "local",
+    "value": "/assets/logo.svg"
+  },
+  "colors": {
+    "primary": "#22C55E",
+    "secondary": "#3B82F6",
+    "accent": "#10B981"
+  },
+  "fonts": {
+    "heading": "Dancing Script",
+    "body": "Dancing Script"
+  },
+  "content": {
+    "numPosts": 11,
+    "ratios": ["1:1", "4:5"]
+  },
+  "positioning": {
+    "oneLiner": "Adventure travel for the bold explorer"
+  },
+  "createdAt": "2026-03-23T06:28:00Z"
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MadMax Travels Social Board</title>
+    <meta name="description" content="MadMax Travels social concept board" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <div class="topbar__brand">
+          <img src="./assets/logo.svg" alt="MadMax Travels logo" class="brand-logo" />
+          <div>
+            <p class="eyebrow">Social Concept Board</p>
+            <h1 id="brandName">MadMax Travels</h1>
+          </div>
+        </div>
+
+        <div class="ratio-switch" role="tablist" aria-label="Post ratio selector">
+          <button class="ratio-pill is-active" data-ratio="1:1" aria-pressed="true">1:1</button>
+          <button class="ratio-pill" data-ratio="4:5" aria-pressed="false">4:5</button>
+        </div>
+
+        <button id="downloadAllBtn" class="button button--primary">Download All</button>
+      </header>
+
+      <main class="board-main">
+        <section class="board-intro">
+          <p id="oneLiner" class="intro-copy">Adventure travel for the bold explorer</p>
+          <p class="intro-meta"><span id="postCount">11</span> concepts · Minimal preview board · PNG export ready</p>
+        </section>
+
+        <section id="boardGrid" class="board-grid" aria-live="polite"></section>
+      </main>
+
+      <footer class="footer">
+        <p>© 2026 <span id="footerBrand">MadMax Travels</span>. All rights reserved.</p>
+      </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+    <script src="./render.js" type="module"></script>
+  </body>
+</html>

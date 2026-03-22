@@ -1,0 +1,144 @@
+{
+  "varieties": [
+    {
+      "name": "Bold & Minimal",
+      "description": "High-contrast, maximal impact. Big numbers, bold vibes. Minimal distractions. Uses primary brand green for highlights.",
+      "posts": [
+        {
+          "id": 1,
+          "layout": "STAT_BIG_NUMBER",
+          "content": {
+            "stat": "47,800+",
+            "label": "Miles Explored",
+            "subtext": "By bold travelers this year."
+          },
+          "ratio": "1:1"
+        },
+        {
+          "id": 2,
+          "layout": "STAT_BIG_NUMBER",
+          "content": {
+            "stat": "70%",
+            "label": "Solo Adventurers",
+            "subtext": "Journeyed fearlessly with us."
+          },
+          "ratio": "4:5"
+        },
+        {
+          "id": 3,
+          "layout": "QUOTE_TESTIMONIAL",
+          "content": {
+            "quote": "Every trip feels legendary.",
+            "author": "Kai N.",
+            "title": "Globetrotter"
+          },
+          "ratio": "1:1"
+        },
+        {
+          "id": 4,
+          "layout": "QUOTE_TESTIMONIAL",
+          "content": {
+            "quote": "No agency gets me moving like MadMax!",
+            "author": "Jess R.",
+            "title": "Weekend Explorer"
+          },
+          "ratio": "4:5"
+        }
+      ]
+    },
+    {
+      "name": "Corporate/Professional",
+      "description": "Trustworthy, clean, and data-driven. Professional copy, clear info. Accents in secondary blue.",
+      "posts": [
+        {
+          "id": 5,
+          "layout": "STAT_BIG_NUMBER",
+          "content": {
+            "stat": "99.2%",
+            "label": "Success Rate",
+            "subtext": "Of all trips in 2025."
+          },
+          "ratio": "1:1"
+        },
+        {
+          "id": 6,
+          "layout": "STAT_BIG_NUMBER",
+          "content": {
+            "stat": "24/7",
+            "label": "Global Support",
+            "subtext": "Help anywhere, every time zone."
+          },
+          "ratio": "4:5"
+        },
+        {
+          "id": 7,
+          "layout": "SERVICE_3_BULLETS",
+          "content": {
+            "title": "Why Travel with Us?",
+            "bullets": [
+              "✓ Expertly Curated",
+              "✓ Transparent Pricing",
+              "✓ Safety Guaranteed"
+            ]
+          },
+          "ratio": "1:1"
+        },
+        {
+          "id": 8,
+          "layout": "SERVICE_3_BULLETS",
+          "content": {
+            "title": "Business Class Service",
+            "bullets": [
+              "✓ Itinerary Management",
+              "✓ Priority Booking",
+              "✓ Exec Upgrades"
+            ]
+          },
+          "ratio": "4:5"
+        }
+      ]
+    },
+    {
+      "name": "Playful/Creative",
+      "description": "Fun, energetic, a sense of adventure. Conversational, sometimes quirky copy. Accent teal highlights.",
+      "posts": [
+        {
+          "id": 9,
+          "layout": "QUOTE_TESTIMONIAL",
+          "content": {
+            "quote": "My passport gets a workout!",
+            "author": "Maddy P.",
+            "title": "Adventure Addict"
+          },
+          "ratio": "1:1"
+        },
+        {
+          "id": 10,
+          "layout": "SERVICE_3_BULLETS",
+          "content": {
+            "title": "Live Boldly!",
+            "bullets": [
+              "✓ Secret Treks",
+              "✓ Laughs Included",
+              "✓ Snap-worthy Spots"
+            ]
+          },
+          "ratio": "4:5"
+        },
+        {
+          "id": 11,
+          "layout": "SERVICE_3_BULLETS",
+          "content": {
+            "title": "Pack Your Curiosity!",
+            "bullets": [
+              "✓ Surprise Destinations",
+              "✓ Epic Food Stops",
+              "✓ New Friends"
+            ]
+          },
+          "ratio": "1:1"
+        }
+      ]
+    }
+  ]
+}
